@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Decoded URL Copier - Options</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, Roboto, "Segoe UI", Arial;
+        padding: 16px;
+      }
+      label {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Decoded URL Copier — Options</h2>
+    <label>
+      <input type="checkbox" id="decodeDefault" />
+      Copy decoded URLs by default
+    </label>
+    <p style="color: #666; font-size: 13px">
+      When disabled the extension will copy URLs exactly as they appear
+      (percent-encoded).
+    </p>
+
+    <script src="options.js"></script>
+  </body>
+</html>

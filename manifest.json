@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Decoded URL Copier",
+  "description": "Copy URLs in decoded (human-readable) format by default — from the page, links, or the toolbar.",
+  "version": "1.0.0",
+  "permissions": ["contextMenus", "storage", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Copy decoded URL"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "128": "icons/icon128.png"
+  }
+}
